@@ -1,11 +1,6 @@
 # Algorithmic Problem Solving Repository
 
-Welcome to the Algorithmic Problem Solving repository! This repository contains solutions to various algorithmic questions and problems to help improve your problem-solving skills.
-
-**Repository Structure:**
-- Problem Statements: Contains problem descriptions as text files.
-- Solution Code: Contains folders for different programming languages, each with separate folders for individual problems. Use clear names for solution files.
-- README.md: Provides an introduction, contributor guidelines, and problem-solving guidelines.
+Welcome to the Algorithmic Problem Solving repository! This repository contains solutions to various algorithmic questions and problems.
 
 **Contributing:**
 1. Fork the repository.
