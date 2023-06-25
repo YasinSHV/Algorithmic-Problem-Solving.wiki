@@ -59,9 +59,6 @@ To solve this problem, we can use a greedy approach by iterating through all pos
 8. Append the final value of `groups` to the `groups_count` list.
 9. After the loop ends, print the `groups_count` list as space-separated numbers.
 
-The algorithm provides the desired output for the given examples and has a time complexity of O(n).
-
-Feel free to modify and adapt the algorithm as needed for your specific implementation.
-```
+The algorithm provides the desired output for the given examples and has a time complexity of O(n^2).
 
 Note this algorithm wont support inputs as large as n = 10^5 
